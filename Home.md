@@ -15,5 +15,5 @@ Install-Package Authin.Api.Sdk
 
 <p dir="rtl">در ادامه با توجه به نیاز یکی از روش‌های زیر برای پیاده‌سازی به کار گرفته شود:</p>
 
-* [AuthorizationCode Flow](https://github.com/authiniam/authin-ne/wiki/AuthorizationCode-Flow)
-* [CIBA Flow](https://github.com/authiniam/authin-ne/wiki/CIBA-Flow)
+* [AuthorizationCode Flow](https://github.com/authiniam/authin-net/wiki/AuthorizationCode-Flow)
+* [CIBA Flow](https://github.com/authiniam/authin-net/wiki/CIBA-Flow)
