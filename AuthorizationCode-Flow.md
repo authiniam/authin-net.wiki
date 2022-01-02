@@ -109,15 +109,13 @@ var refreshTokenRequest = RefreshTokenRequest.GetBuilder()
 	.SetBaseUrl("IAM_BASE_ADDRESS")
 	.SetClientId("YOUR_CLIENT_ID")
 	.SetClientSecret("YOUR_CLIENT_SECRET")
-	.SetAccessToken(tokenResult.AccessToken)	(1)
-	.SetGrantType("refresh_token")			(2)
-	.SetRefreshToken(tokenResult.RefreshToken)	(3)
+	.SetGrantType("refresh_token")			(1)
+	.SetRefreshToken(tokenResult.RefreshToken)	(2)
 	.Build();
 
-var tokenResult = await tokenRequest.Execute();	(4)
+var tokenResult = await tokenRequest.Execute();	        (3)
 ```
 <ol dir="rtl">
-	<li><code>access_token</code> دریافتی در مرحله ۲</li>
 	<li>این مقدار باید برابر با <code>refresh_token</code> باشد</li>
 	<li><code>refresh_token</code> دریافتی در مرحله ۲</li>
 	<li>جواب دریافتی شامل <code>access_token</code> و <code>id_token</code>های جدید همانند پاسخ مرحله 2 خواهد بود.</li>
