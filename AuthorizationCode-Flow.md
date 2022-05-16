@@ -18,7 +18,8 @@ var authorizationRequest = AuthorizationCodeRequest.GetBuilder()
     .SetState("some_data")                                  	(8)
     .Build();
 
-var authorizationResult = await authorizationRequest.Execute();	(9)
+var authorizationResult = await authorizationRequest.Execute();
+var authorizationUri = authorizationResult.AbsoluteUri;		(9)
 ```
 <ol dir="rtl">
 	<li>آدرس سامانه احراز هویت مثال:  <code>https://demo.authin.ir</code></li>
