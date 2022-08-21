@@ -194,3 +194,5 @@ post_logout_redirect_uri?state=YOUR_STATE
 ```
 
 <blockquote dir="rtl"> <strong>توجه:</strong> در صورتی که پارامتر  <code>id_token_hint</code> همراه درخواست ارسال نشود، فرآیند خروج کاربر به طور کامل <strong>اجرا می‌شود</strong> اما کاربر به آدرس <code>post_logout_redirect_uri</code> بازهدایت <strong>نخواهد شد</strong>.</blockquote>
+
+<blockquote dir="rtl"> <strong>توجه:</strong> درصورتی که نیاز ندارید تا کاربر بعد از اتمام خروج به سامانه شما بازهدایت شود، صرفا کاربر را به <code>https://&lt;authin_idp_address&gt;/logout</code> هدایت کنید</strong>.</blockquote>
